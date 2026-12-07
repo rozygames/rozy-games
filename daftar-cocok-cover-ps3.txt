@@ -4,13 +4,13 @@ Jumlah judul: 3194
 Petunjuk: Cocokkan judul game dengan nama file gambar cover berformat JPG. Jika cover belum tersedia atau belum cocok, isi bagian Cover dengan nama file JPG yang benar.
 
 0001. PES 2027 Bitbox Patch + Liga Indonesia Season Summer 2027
-     Cover: [ISI NAMA FILE COVER DI SINI]
+     Cover: pes-2027-bitbox.jpg
 
 0002. PES 2027 Gembox Patch Season Summer 2027
-     Cover: [ISI NAMA FILE COVER DI SINI]
+     Cover: pes-2027-gembox.jpg
 
 0003. PES 2027 VR Patch Season Summer 2027
-     Cover: [ISI NAMA FILE COVER DI SINI]
+     Cover: pes-2027-vr.jpg
 
 0004. 007 Legends
      Cover: 007 Legends.jpg
