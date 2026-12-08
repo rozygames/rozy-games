@@ -27,6 +27,22 @@
 .ps3-service-links a span{color:#c91627}
 @media(max-width:650px){.ps3-service-inner{grid-template-columns:1fr;padding:24px 15px;gap:18px}.ps3-service-copy p{font-size:13px}.ps3-primary-action,.ps3-secondary-action{flex:1;text-align:center}}
 
+
+.catalog-heading{margin:0 0 18px}
+.catalog-kicker{display:inline-block;color:#c91627;font-size:10px;font-weight:900;letter-spacing:2px;margin-bottom:7px}
+.catalog-heading h2{font-size:clamp(21px,3vw,29px);line-height:1.2;margin:0 0 8px;color:#202027;font-weight:850}
+.catalog-heading p{max-width:720px;margin:0;color:#666;font-size:13px;line-height:1.7}
+.ps3-alphabet-wrap{margin:16px 0 22px;padding:15px;background:#fff;border:1px solid #eee;border-radius:13px;box-shadow:0 5px 18px rgba(20,20,20,.045)}
+.ps3-alphabet-label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.ps3-alphabet-label strong{font-size:10px;letter-spacing:1.2px;color:#333}
+.ps3-alphabet-label span{font-size:11px;color:#888}
+.ps3-alphabet{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px}
+.ps3-alphabet button{min-height:36px;border:1px solid #e9e9e9;border-radius:8px;background:#fafafa;color:#333;font-size:12px;font-weight:800;cursor:pointer;transition:background .18s,border-color .18s,color .18s,transform .18s}
+.ps3-alphabet button:hover{border-color:#c91627;color:#c91627;transform:translateY(-1px)}
+.ps3-alphabet button[aria-pressed="true"]{background:#c91627;border-color:#c91627;color:#fff;box-shadow:0 4px 10px rgba(201,22,39,.18)}
+#ps3-load-more{grid-column:1/-1;width:100%;padding:13px 16px;margin:16px 0;border:0;border-radius:9px;background:#c91627;color:#fff;font-weight:800;cursor:pointer}
+#ps3-load-more:hover{background:#a91122}
+@media(max-width:600px){.ps3-alphabet-wrap{padding:12px}.ps3-alphabet{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.ps3-alphabet button{min-height:35px}.ps3-alphabet-label span{font-size:10px}.catalog-heading p{font-size:12px}}
 </style>
 
 <link rel="canonical" href="https://rozygames.github.io/rozy-games/ps3.html">
@@ -109,9 +125,17 @@
     </div>
   </div>
 </section>
-<section class="catalog-wrap"><div class="catalog-tools"><label class="search-box"><span>⌕</span><input type="search" id="gameSearch" placeholder="Cari judul game PS3..." aria-label="Cari judul game PS3"></label><span class="result-count" id="resultCount"></span></div><div class="ps3-alphabet" id="ps3Alphabet" aria-label="Pilih huruf awal game" style="display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px;">
-<button type="button" data-letter="*" aria-pressed="true" style="padding:8px 12px;border:1px solid #ddd;border-radius:8px;background:#c91627;color:white;font-weight:700;">Semua</button>
-<button type="button" data-letter="A" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">A</button><button type="button" data-letter="B" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">B</button><button type="button" data-letter="C" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">C</button><button type="button" data-letter="D" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">D</button><button type="button" data-letter="E" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">E</button><button type="button" data-letter="F" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">F</button><button type="button" data-letter="G" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">G</button><button type="button" data-letter="H" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">H</button><button type="button" data-letter="I" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">I</button><button type="button" data-letter="J" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">J</button><button type="button" data-letter="K" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">K</button><button type="button" data-letter="L" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">L</button><button type="button" data-letter="M" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">M</button><button type="button" data-letter="N" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">N</button><button type="button" data-letter="O" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">O</button><button type="button" data-letter="P" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">P</button><button type="button" data-letter="Q" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">Q</button><button type="button" data-letter="R" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">R</button><button type="button" data-letter="S" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">S</button><button type="button" data-letter="T" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">T</button><button type="button" data-letter="U" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">U</button><button type="button" data-letter="V" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">V</button><button type="button" data-letter="W" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">W</button><button type="button" data-letter="X" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">X</button><button type="button" data-letter="Y" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">Y</button><button type="button" data-letter="Z" aria-pressed="false" style="padding:8px 11px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222;font-weight:700;">Z</button>
+<section class="catalog-wrap"><div class="catalog-heading">
+  <span class="catalog-kicker">ROZY GAMES · PLAYSTATION 3</span>
+  <h2>Jelajahi Koleksi Game PS3</h2>
+  <p>Ribuan pilihan game menanti. Pilih huruf awal untuk menjelajahi koleksi, atau cari langsung judul game favoritmu.</p>
+</div>
+<div class="catalog-tools"><label class="search-box"><span>⌕</span><input type="search" id="gameSearch" placeholder="Cari judul game PS3..." aria-label="Cari judul game PS3"></label><span class="result-count" id="resultCount"></span></div><div class="ps3-alphabet-wrap">
+  <div class="ps3-alphabet-label"><strong>PILIH HURUF AWAL</strong><span>Temukan game lebih cepat</span></div>
+  <div class="ps3-alphabet" id="ps3Alphabet" aria-label="Pilih huruf awal game">
+    <button type="button" data-letter="*" aria-pressed="true">Semua</button>
+    <button type="button" data-letter="A" aria-pressed="false">A</button><button type="button" data-letter="B" aria-pressed="false">B</button><button type="button" data-letter="C" aria-pressed="false">C</button><button type="button" data-letter="D" aria-pressed="false">D</button><button type="button" data-letter="E" aria-pressed="false">E</button><button type="button" data-letter="F" aria-pressed="false">F</button><button type="button" data-letter="G" aria-pressed="false">G</button><button type="button" data-letter="H" aria-pressed="false">H</button><button type="button" data-letter="I" aria-pressed="false">I</button><button type="button" data-letter="J" aria-pressed="false">J</button><button type="button" data-letter="K" aria-pressed="false">K</button><button type="button" data-letter="L" aria-pressed="false">L</button><button type="button" data-letter="M" aria-pressed="false">M</button><button type="button" data-letter="N" aria-pressed="false">N</button><button type="button" data-letter="O" aria-pressed="false">O</button><button type="button" data-letter="P" aria-pressed="false">P</button><button type="button" data-letter="Q" aria-pressed="false">Q</button><button type="button" data-letter="R" aria-pressed="false">R</button><button type="button" data-letter="S" aria-pressed="false">S</button><button type="button" data-letter="T" aria-pressed="false">T</button><button type="button" data-letter="U" aria-pressed="false">U</button><button type="button" data-letter="V" aria-pressed="false">V</button><button type="button" data-letter="W" aria-pressed="false">W</button><button type="button" data-letter="X" aria-pressed="false">X</button><button type="button" data-letter="Y" aria-pressed="false">Y</button><button type="button" data-letter="Z" aria-pressed="false">Z</button>
+  </div>
 </div><div class="game-list" id="gameList"></div></section>
 </main>
 <footer class="site-footer"><div class="footer-main"><div class="brand footer-brand"><img class="brand-logo" src="assets/logo-rozy.png" alt="Logo Rozy Games"><span class="brand-text"><strong>ROZY GAMES</strong><small>GAME & SERVICE PLAYSTATION</small></span></div><p>Tempat mencari game dan layanan PlayStation di Kota Solok.</p><p class="footer-contact-label">Hubungi dan ikuti Rozy Games:</p>
@@ -134,8 +158,7 @@ alphabet.addEventListener('click',event=>{
  alphabet.querySelectorAll('button').forEach(b=>{
   const active=b.dataset.letter===selectedLetter;
   b.setAttribute('aria-pressed',String(active));
-  b.style.background=active?'#c91627':'#fff';
-  b.style.color=active?'#fff':'#222';
+  
  });
  visibleLimit=60;render();
 });
@@ -161,19 +184,6 @@ const info=document.createElement('div');info.className='game-card-info';const p
   }
 }
 search.addEventListener('input',()=>{visibleLimit=60;render();});
-  const oldMore = document.getElementById('ps3-load-more');
-  if(oldMore) oldMore.remove();
-  if(visibleLimit < found.length){
-    const more = document.createElement('button');
-    more.id = 'ps3-load-more';
-    more.type = 'button';
-    more.className = 'load-more';
-    more.textContent = 'Muat Game Berikutnya (' + Math.min(60, found.length-visibleLimit) + ')';
-    more.style.cssText = 'grid-column:1/-1;width:100%;padding:14px;margin:16px 0;border:0;border-radius:10px;background:#c62828;color:#fff;font-weight:700;cursor:pointer;';
-    more.addEventListener('click',()=>{visibleLimit=Math.min(visibleLimit+60,found.length);render();});
-    list.append(more);
-  }
-
-  render();
+render();
 </script>
 </body></html>
