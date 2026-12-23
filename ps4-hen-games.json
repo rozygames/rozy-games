@@ -9036,10 +9036,11 @@
     "title": "Captain Tsubasa Rise of New Champions",
     "source_title": "Captain Tsubasa Rise of New Champions",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1001,
-    "raw": "Captain Tsubasa Rise of New Champions"
+    "raw": "Captain Tsubasa Rise of New Champions",
+    "subtitleTitle": "Captain Tsubasa Rise of New Champions"
   },
   {
     "title": "Car Mechanic Simulator",
@@ -18099,10 +18100,11 @@
     "title": "Fallout 4 Game of The Year Edition",
     "source_title": "Fallout 4 Game of The Year Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2006,
-    "raw": "Fallout 4 Game of The Year Edition"
+    "raw": "Fallout 4 Game of The Year Edition",
+    "subtitleTitle": "Fallout 4 Game of The Year Edition"
   },
   {
     "title": "Fallout Brotherhood of Steel",
@@ -18243,10 +18245,11 @@
     "title": "Far Cry 5 Gold Edition",
     "source_title": "Far Cry 5 Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2022,
-    "raw": "Far Cry 5 Gold Edition"
+    "raw": "Far Cry 5 Gold Edition",
+    "subtitleTitle": "Far Cry 5 Gold Edition"
   },
   {
     "title": "Far Cry 6",
@@ -56907,10 +56910,11 @@
     "title": "Unravel Two",
     "source_title": "Unravel Two",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6309,
-    "raw": "Unravel Two"
+    "raw": "Unravel Two",
+    "subtitleTitle": "Unravel Two"
   },
   {
     "title": "Unreal Tournament",
@@ -60072,10 +60076,11 @@
     "title": "Yakuza 0",
     "source_title": "Yakuza 0",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6660,
-    "raw": "Yakuza 0"
+    "raw": "Yakuza 0",
+    "subtitleTitle": "Yakuza 0"
   },
   {
     "title": "Yakuza 2",
@@ -60135,10 +60140,11 @@
     "title": "Yakuza Kiwami 2",
     "source_title": "Yakuza Kiwami 2",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6667,
-    "raw": "Yakuza Kiwami 2"
+    "raw": "Yakuza Kiwami 2",
+    "subtitleTitle": "Yakuza Kiwami 2"
   },
   {
     "title": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition",
