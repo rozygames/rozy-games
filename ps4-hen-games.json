@@ -11361,10 +11361,11 @@
     "title": "Crash Team Racing Nitro Fueled",
     "source_title": "Crash Team Racing Nitro Fueled",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1259,
-    "raw": "Crash Team Racing Nitro Fueled"
+    "raw": "Crash Team Racing Nitro Fueled",
+    "subtitleTitle": "Crash Team Racing Nitro Fueled"
   },
   {
     "title": "Crash Twinsanity",
@@ -34385,10 +34386,11 @@
     "title": "Need for Speed Heat Deluxe Edition",
     "source_title": "Need for Speed Heat Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3811,
-    "raw": "Need for Speed Heat Deluxe Edition"
+    "raw": "Need for Speed Heat Deluxe Edition",
+    "subtitleTitle": "Need for Speed Heat Deluxe Edition"
   },
   {
     "title": "Need for Speed High Stakes",
@@ -49761,10 +49763,11 @@
     "title": "Tekken 7 Ultimate Edition",
     "source_title": "Tekken 7 Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5516,
-    "raw": "Tekken 7 Ultimate Edition"
+    "raw": "Tekken 7 Ultimate Edition",
+    "subtitleTitle": "Tekken 7 Ultimate Edition"
   },
   {
     "title": "Tekken Dark Resurrection",
