@@ -43586,10 +43586,11 @@
     "title": "Shadow of The Tomb Raider Definitive Edition",
     "source_title": "Shadow of The Tomb Raider Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4831,
-    "raw": "Shadow of The Tomb Raider Definitive Edition"
+    "raw": "Shadow of The Tomb Raider Definitive Edition",
+    "subtitleTitle": "Shadow of The Tomb Raider Definitive Edition"
   },
   {
     "title": "Shadow Point",
