@@ -624,10 +624,11 @@
     "title": "A Plague Tale Innocence",
     "source_title": "A Plague Tale Innocence",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 68,
-    "raw": "A Plague Tale Innocence"
+    "raw": "A Plague Tale Innocence",
+    "subtitleTitle": "A Plague Tale Innocence"
   },
   {
     "title": "A Ressha de Ikou Exp",
@@ -678,10 +679,11 @@
     "title": "A Way Out",
     "source_title": "A Way Out",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 74,
-    "raw": "A Way Out"
+    "raw": "A Way Out",
+    "subtitleTitle": "A Way Out"
   },
   {
     "title": "A Year of Springs",
@@ -1659,10 +1661,11 @@
     "title": "Afterimage",
     "source_title": "Afterimage",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 183,
-    "raw": "Afterimage"
+    "raw": "Afterimage",
+    "subtitleTitle": "Afterimage"
   },
   {
     "title": "Afterlife",
@@ -4089,10 +4092,11 @@
     "title": "Assassins Creed 3 Remastered",
     "source_title": "Assassins Creed 3 Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 453,
-    "raw": "Assassins Creed 3 Remastered"
+    "raw": "Assassins Creed 3 Remastered",
+    "subtitleTitle": "Assassin's Creed III Remastered"
   },
   {
     "title": "Assassins Creed 4 Black Flag Freedom Cry",
@@ -4107,10 +4111,11 @@
     "title": "Assassins Creed 4 Black Flag Gold Edition",
     "source_title": "Assassins Creed 4 Black Flag Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 455,
-    "raw": "Assassins Creed 4 Black Flag Gold Edition"
+    "raw": "Assassins Creed 4 Black Flag Gold Edition",
+    "subtitleTitle": "Assassin's Creed IV Black Flag Gold Edition"
   },
   {
     "title": "Assassins Creed Bloodlines",
@@ -4143,10 +4148,11 @@
     "title": "Assassins Creed Mirage",
     "source_title": "Assassins Creed Mirage",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 459,
-    "raw": "Assassins Creed Mirage"
+    "raw": "Assassins Creed Mirage",
+    "subtitleTitle": "Assassin's Creed Mirage"
   },
   {
     "title": "Assassins Creed Odyssey Gold Edition",
@@ -4161,64 +4167,71 @@
     "title": "Assassins Creed Odyssey Ultimate Edition",
     "source_title": "Assassins Creed Odyssey Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 461,
-    "raw": "Assassins Creed Odyssey Ultimate Edition"
+    "raw": "Assassins Creed Odyssey Ultimate Edition",
+    "subtitleTitle": "Assassin's Creed Odyssey Ultimate Edition"
   },
   {
     "title": "Assassins Creed Origins",
     "source_title": "Assassins Creed Origins",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 462,
-    "raw": "Assassins Creed Origins"
+    "raw": "Assassins Creed Origins",
+    "subtitleTitle": "Assassin's Creed ORIGINS"
   },
   {
     "title": "Assassins Creed Rogue Remastered",
     "source_title": "Assassins Creed Rogue Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 463,
-    "raw": "Assassins Creed Rogue Remastered"
+    "raw": "Assassins Creed Rogue Remastered",
+    "subtitleTitle": "Assassin's Creed Rogue Remastered"
   },
   {
     "title": "Assassins Creed Syndicate Gold Edition",
     "source_title": "Assassins Creed Syndicate Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 464,
-    "raw": "Assassins Creed Syndicate Gold Edition"
+    "raw": "Assassins Creed Syndicate Gold Edition",
+    "subtitleTitle": "Assassin's Creed Syndicate"
   },
   {
     "title": "Assassins Creed The Ezio Collection",
     "source_title": "Assassins Creed The Ezio Collection",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 465,
-    "raw": "Assassins Creed The Ezio Collection"
+    "raw": "Assassins Creed The Ezio Collection",
+    "subtitleTitle": "Assassin's Creed The Ezio Collection"
   },
   {
     "title": "Assassins Creed Unity",
     "source_title": "Assassins Creed Unity",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 466,
-    "raw": "Assassins Creed Unity"
+    "raw": "Assassins Creed Unity",
+    "subtitleTitle": "Assassin's Creed Unity"
   },
   {
     "title": "Assassins Creed Valhalla",
     "source_title": "Assassins Creed Valhalla",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 467,
-    "raw": "Assassins Creed Valhalla"
+    "raw": "Assassins Creed Valhalla",
+    "subtitleTitle": "Assassin's Creed Valhalla Ultimate Edition"
   },
   {
     "title": "Assault Android Cactus",
@@ -5862,10 +5875,11 @@
     "title": "Bayonetta",
     "source_title": "Bayonetta",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 650,
-    "raw": "Bayonetta"
+    "raw": "Bayonetta",
+    "subtitleTitle": "Bayonetta"
   },
   {
     "title": "BDSM Big Drunk Satanic Massacre",
@@ -7122,10 +7136,11 @@
     "title": "Bloodborne Game of The Year Edition",
     "source_title": "Bloodborne Game of The Year Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 790,
-    "raw": "Bloodborne Game of The Year Edition"
+    "raw": "Bloodborne Game of The Year Edition",
+    "subtitleTitle": "Bloodborne Game of The Year Edition"
   },
   {
     "title": "BloodRayne",
@@ -9570,10 +9585,11 @@
     "title": "Celeste",
     "source_title": "Celeste",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1062,
-    "raw": "Celeste"
+    "raw": "Celeste",
+    "subtitleTitle": "Celeste"
   },
   {
     "title": "Celeste Classic",
@@ -10983,10 +10999,11 @@
     "title": "Control Ultimate Edition",
     "source_title": "Control Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1219,
-    "raw": "Control Ultimate Edition"
+    "raw": "Control Ultimate Edition",
+    "subtitleTitle": "Control Ultimate Edition"
   },
   {
     "title": "Convergence A League of Legends Story",
@@ -11892,10 +11909,11 @@
     "title": "Crysis 2 Remastered",
     "source_title": "Crysis 2 Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1320,
-    "raw": "Crysis 2 Remastered"
+    "raw": "Crysis 2 Remastered",
+    "subtitleTitle": "Crysis 2 Remastered"
   },
   {
     "title": "Crysis 3 Remastered",
@@ -11910,10 +11928,11 @@
     "title": "Crysis Remastered",
     "source_title": "Crysis Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1322,
-    "raw": "Crysis Remastered"
+    "raw": "Crysis Remastered",
+    "subtitleTitle": "Crysis 1 Remastered"
   },
   {
     "title": "Crystar",
@@ -12126,10 +12145,11 @@
     "title": "Cyberpunk 2077",
     "source_title": "Cyberpunk 2077",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1346,
-    "raw": "Cyberpunk 2077"
+    "raw": "Cyberpunk 2077",
+    "subtitleTitle": "Cyberpunk 2077"
   },
   {
     "title": "CyberTD",
@@ -12567,10 +12587,11 @@
     "title": "Dark Souls Remastered",
     "source_title": "Dark Souls Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1395,
-    "raw": "Dark Souls Remastered"
+    "raw": "Dark Souls Remastered",
+    "subtitleTitle": "Dark Souls Remastered"
   },
   {
     "title": "Dark Summit",
@@ -12900,10 +12921,11 @@
     "title": "Days Gone",
     "source_title": "Days Gone",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1432,
-    "raw": "Days Gone"
+    "raw": "Days Gone",
+    "subtitleTitle": "Days Gone"
   },
   {
     "title": "Days of Doom",
@@ -13026,10 +13048,11 @@
     "title": "Dead Island 2 Gold Edition",
     "source_title": "Dead Island 2 Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1446,
-    "raw": "Dead Island 2 Gold Edition"
+    "raw": "Dead Island 2 Gold Edition",
+    "subtitleTitle": "Dead Island 2 Gold Edition"
   },
   {
     "title": "Dead Island Definitive Edition",
@@ -13350,19 +13373,21 @@
     "title": "Death Stranding",
     "source_title": "Death Stranding",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1482,
-    "raw": "Death Stranding"
+    "raw": "Death Stranding",
+    "subtitleTitle": "Death Stranding"
   },
   {
     "title": "Deaths Door",
     "source_title": "Deaths Door",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1483,
-    "raw": "Deaths Door"
+    "raw": "Deaths Door",
+    "subtitleTitle": "Death's Door"
   },
   {
     "title": "Deaths Gambit",
@@ -13629,10 +13654,11 @@
     "title": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles",
     "source_title": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1513,
-    "raw": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles"
+    "raw": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles",
+    "subtitleTitle": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles"
   },
   {
     "title": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles 2 Deluxe Edition",
@@ -13926,10 +13952,11 @@
     "title": "Detroit Become Human",
     "source_title": "Detroit Become Human",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1546,
-    "raw": "Detroit Become Human"
+    "raw": "Detroit Become Human",
+    "subtitleTitle": "Detroit Become Human"
   },
   {
     "title": "Deus Ex Mankind Divided",
@@ -13998,10 +14025,11 @@
     "title": "Devil May Cry 5 Deluxe Edition",
     "source_title": "Devil May Cry 5 Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1554,
-    "raw": "Devil May Cry 5 Deluxe Edition"
+    "raw": "Devil May Cry 5 Deluxe Edition",
+    "subtitleTitle": "Devil May Cry 5 Deluxe Edition"
   },
   {
     "title": "Devil May Cry HD Collection",
@@ -14511,10 +14539,11 @@
     "title": "Dishonored Death of The Outsider",
     "source_title": "Dishonored Death of The Outsider",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1611,
-    "raw": "Dishonored Death of The Outsider"
+    "raw": "Dishonored Death of The Outsider",
+    "subtitleTitle": "Dishonored Death of the Outsider"
   },
   {
     "title": "Dishonored Definitive Edition",
@@ -15564,10 +15593,11 @@
     "title": "Dragon Ball Z Kakarot",
     "source_title": "Dragon Ball Z Kakarot",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1728,
-    "raw": "Dragon Ball Z Kakarot"
+    "raw": "Dragon Ball Z Kakarot",
+    "subtitleTitle": "Dragonball Z Kakarot Ultimate Edition Subtitle Indonesia"
   },
   {
     "title": "Dragon Ball Z Shin Budokai",
@@ -16968,10 +16998,11 @@
     "title": "Elden Ring Shadow of The Erdtree",
     "source_title": "Elden Ring Shadow of The Erdtree",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1884,
-    "raw": "Elden Ring Shadow of The Erdtree"
+    "raw": "Elden Ring Shadow of The Erdtree",
+    "subtitleTitle": "Elden Ring Shadow of the Erdtree"
   },
   {
     "title": "Eldest Souls",
@@ -17166,10 +17197,11 @@
     "title": "Ender Lilies Quietus of The Knights",
     "source_title": "Ender Lilies Quietus of The Knights",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1906,
-    "raw": "Ender Lilies Quietus of The Knights"
+    "raw": "Ender Lilies Quietus of The Knights",
+    "subtitleTitle": "Ender Lilies Quietus of The Knights"
   },
   {
     "title": "Ender Magnolia Bloom in The Mist",
@@ -17652,10 +17684,11 @@
     "title": "Evil West",
     "source_title": "Evil West",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 1960,
-    "raw": "Evil West"
+    "raw": "Evil West",
+    "subtitleTitle": "Evil West"
   },
   {
     "title": "Evil Zone",
@@ -18399,19 +18432,21 @@
     "title": "Fatal Frame Maiden of Black Water",
     "source_title": "Fatal Frame Maiden of Black Water",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2043,
-    "raw": "Fatal Frame Maiden of Black Water"
+    "raw": "Fatal Frame Maiden of Black Water",
+    "subtitleTitle": "Fatal Frame Maiden of Black Water"
   },
   {
     "title": "Fatal Frame Mask of The Lunar Eclipse",
     "source_title": "Fatal Frame Mask of The Lunar Eclipse",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2044,
-    "raw": "Fatal Frame Mask of The Lunar Eclipse"
+    "raw": "Fatal Frame Mask of The Lunar Eclipse",
+    "subtitleTitle": "Fatal Frame Mask of The Lunar Eclipse"
   },
   {
     "title": "Fatal Fury Battle Archives Volume 2",
@@ -18966,10 +19001,11 @@
     "title": "Final Fantasy VII Remake",
     "source_title": "Final Fantasy VII Remake",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2106,
-    "raw": "Final Fantasy VII Remake"
+    "raw": "Final Fantasy VII Remake",
+    "subtitleTitle": "Final Fantasy VII Remake"
   },
   {
     "title": "Final Fantasy VIII Remastered",
@@ -20793,10 +20829,11 @@
     "title": "Ghost of Tsushima Directors Cut",
     "source_title": "Ghost of Tsushima Directors Cut",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2309,
-    "raw": "Ghost of Tsushima Directors Cut"
+    "raw": "Ghost of Tsushima Directors Cut",
+    "subtitleTitle": "Ghost of Tsushima Directors Cut"
   },
   {
     "title": "Ghost Parade",
@@ -21243,37 +21280,41 @@
     "title": "God of War 2018",
     "source_title": "God of War 2018",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2359,
-    "raw": "God of War 2018"
+    "raw": "God of War 2018",
+    "subtitleTitle": "God Of War 2018"
   },
   {
     "title": "God of War 3 Remastered",
     "source_title": "God of War 3 Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2360,
-    "raw": "God of War 3 Remastered"
+    "raw": "God of War 3 Remastered",
+    "subtitleTitle": "God Of War 3 Remastered"
   },
   {
     "title": "God of War Ragnarok",
     "source_title": "God of War Ragnarok",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2361,
-    "raw": "God of War Ragnarok"
+    "raw": "God of War Ragnarok",
+    "subtitleTitle": "God Of War Ragnarok"
   },
   {
     "title": "God of War Sons of Sparta",
     "source_title": "God of War Sons of Sparta",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2362,
-    "raw": "God of War Sons of Sparta"
+    "raw": "God of War Sons of Sparta",
+    "subtitleTitle": "God of War Sons of Sparta"
   },
   {
     "title": "God Wars Future Past",
@@ -21765,10 +21806,11 @@
     "title": "Grand Theft Auto V",
     "source_title": "Grand Theft Auto V",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2417,
-    "raw": "Grand Theft Auto V"
+    "raw": "Grand Theft Auto V",
+    "subtitleTitle": "Grand Theft Auto V"
   },
   {
     "title": "Grand Theft Auto Vice City",
@@ -21927,10 +21969,11 @@
     "title": "Green Hell",
     "source_title": "Green Hell",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2435,
-    "raw": "Green Hell"
+    "raw": "Green Hell",
+    "subtitleTitle": "Green Hell"
   },
   {
     "title": "Greyhill Incident",
@@ -22863,10 +22906,11 @@
     "title": "Harvest Moon A Wonderful Life Special Edition",
     "source_title": "Harvest Moon A Wonderful Life Special Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2539,
-    "raw": "Harvest Moon A Wonderful Life Special Edition"
+    "raw": "Harvest Moon A Wonderful Life Special Edition",
+    "subtitleTitle": "Harvest Moon A Wonderful Life Special Edition"
   },
   {
     "title": "Harvest Moon Back to Nature",
@@ -22917,10 +22961,11 @@
     "title": "Harvest Moon Save The Homeland",
     "source_title": "Harvest Moon Save The Homeland",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2545,
-    "raw": "Harvest Moon Save The Homeland"
+    "raw": "Harvest Moon Save The Homeland",
+    "subtitleTitle": "Harvest Moon Save the Homeland"
   },
   {
     "title": "Harvest Moon The winds of Anthos",
@@ -23673,10 +23718,11 @@
     "title": "Hogwarts Legacy",
     "source_title": "Hogwarts Legacy",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2629,
-    "raw": "Hogwarts Legacy"
+    "raw": "Hogwarts Legacy",
+    "subtitleTitle": "Hogwarts Legacy"
   },
   {
     "title": "Hohokum",
@@ -23826,19 +23872,21 @@
     "title": "Horizon Forbidden West",
     "source_title": "Horizon Forbidden West",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2646,
-    "raw": "Horizon Forbidden West"
+    "raw": "Horizon Forbidden West",
+    "subtitleTitle": "Horizon Forbidden West"
   },
   {
     "title": "Horizon Zero Dawn Complete Edition",
     "source_title": "Horizon Zero Dawn Complete Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2647,
-    "raw": "Horizon Zero Dawn Complete Edition"
+    "raw": "Horizon Zero Dawn Complete Edition",
+    "subtitleTitle": "Horizon Zero Dawn Complete Edition"
   },
   {
     "title": "Horned Knight",
@@ -24600,10 +24648,11 @@
     "title": "Immortals Fenyx Rising",
     "source_title": "Immortals Fenyx Rising",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2732,
-    "raw": "Immortals Fenyx Rising"
+    "raw": "Immortals Fenyx Rising",
+    "subtitleTitle": "Immortal Fenyx Rising"
   },
   {
     "title": "Imp of The Sun",
@@ -24789,10 +24838,11 @@
     "title": "InFamous Second Son",
     "source_title": "InFamous Second Son",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2753,
-    "raw": "InFamous Second Son"
+    "raw": "InFamous Second Son",
+    "subtitleTitle": "Infamous Second Son"
   },
   {
     "title": "Infernax",
@@ -25239,10 +25289,11 @@
     "title": "It Takes Two",
     "source_title": "It Takes Two",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2803,
-    "raw": "It Takes Two"
+    "raw": "It Takes Two",
+    "subtitleTitle": "It Takes Two"
   },
   {
     "title": "Itadaki Smash",
@@ -25815,10 +25866,11 @@
     "title": "Judgment",
     "source_title": "Judgment",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2867,
-    "raw": "Judgment"
+    "raw": "Judgment",
+    "subtitleTitle": "Judgment"
   },
   {
     "title": "Juiced",
@@ -26238,10 +26290,11 @@
     "title": "Kamen Rider Memory of Heroez",
     "source_title": "Kamen Rider Memory of Heroez",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2914,
-    "raw": "Kamen Rider Memory of Heroez"
+    "raw": "Kamen Rider Memory of Heroez",
+    "subtitleTitle": "Kamen Rider Memory Of Heroez"
   },
   {
     "title": "Kamen Rider V3",
@@ -26382,10 +26435,11 @@
     "title": "Kena Bridge of Spirits",
     "source_title": "Kena Bridge of Spirits",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2930,
-    "raw": "Kena Bridge of Spirits"
+    "raw": "Kena Bridge of Spirits",
+    "subtitleTitle": "Kena Bridge of Spirits"
   },
   {
     "title": "Kentucky Route Zero TV Edition",
@@ -26643,10 +26697,11 @@
     "title": "Kingdom Come Deliverance Royal Edition",
     "source_title": "Kingdom Come Deliverance Royal Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 2959,
-    "raw": "Kingdom Come Deliverance Royal Edition"
+    "raw": "Kingdom Come Deliverance Royal Edition",
+    "subtitleTitle": "Kingdom Come Deliverance Royal Edition"
   },
   {
     "title": "Kingdom Hearts 2",
@@ -27858,10 +27913,11 @@
     "title": "LEGO City Undercover",
     "source_title": "LEGO City Undercover",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3094,
-    "raw": "LEGO City Undercover"
+    "raw": "LEGO City Undercover",
+    "subtitleTitle": "LEGO City Undercover"
   },
   {
     "title": "LEGO DC Super Villains Deluxe Edition",
@@ -28389,10 +28445,11 @@
     "title": "Lies of P",
     "source_title": "Lies of P",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3153,
-    "raw": "Lies of P"
+    "raw": "Lies of P",
+    "subtitleTitle": "Lies of P"
   },
   {
     "title": "Life Goes On",
@@ -28452,10 +28509,11 @@
     "title": "Life is Strange Remastered",
     "source_title": "Life is Strange Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3160,
-    "raw": "Life is Strange Remastered"
+    "raw": "Life is Strange Remastered",
+    "subtitleTitle": "Life is Strange Remastered"
   },
   {
     "title": "Life is Strange True Colors",
@@ -28515,19 +28573,21 @@
     "title": "Like A Dragon Gaiden The Man Who Erased His Name",
     "source_title": "Like A Dragon Gaiden The Man Who Erased His Name",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3167,
-    "raw": "Like A Dragon Gaiden The Man Who Erased His Name"
+    "raw": "Like A Dragon Gaiden The Man Who Erased His Name",
+    "subtitleTitle": "Like A Dragon Gaiden The Man Who Erased His Name"
   },
   {
     "title": "Like A Dragon Infinite Wealth Ultimate Edition",
     "source_title": "Like A Dragon Infinite Wealth Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3168,
-    "raw": "Like A Dragon Infinite Wealth Ultimate Edition"
+    "raw": "Like A Dragon Infinite Wealth Ultimate Edition",
+    "subtitleTitle": "Like A Dragon Infinite Wealth Ultimate Edition"
   },
   {
     "title": "Like A Dragon Ishin Deluxe Edition",
@@ -28542,10 +28602,11 @@
     "title": "Like a Dragon Pirate Yakuza in Hawaii Digital Deluxe Edition",
     "source_title": "Like a Dragon Pirate Yakuza in Hawaii Digital Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3170,
-    "raw": "Like a Dragon Pirate Yakuza in Hawaii Digital Deluxe Edition"
+    "raw": "Like a Dragon Pirate Yakuza in Hawaii Digital Deluxe Edition",
+    "subtitleTitle": "Like A Dragon Pirate Yakuza in Hawaii Digital Deluxe Edition"
   },
   {
     "title": "Lil Guardsman",
@@ -28650,10 +28711,11 @@
     "title": "Little Nightmares 3 Deluxe Edition",
     "source_title": "Little Nightmares 3 Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3182,
-    "raw": "Little Nightmares 3 Deluxe Edition"
+    "raw": "Little Nightmares 3 Deluxe Edition",
+    "subtitleTitle": "Little Nightmares 3 Deluxe Edition"
   },
   {
     "title": "Little Noah Scion of Paradise",
@@ -29550,28 +29612,31 @@
     "title": "Mafia 2 Definitive Edition",
     "source_title": "Mafia 2 Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3282,
-    "raw": "Mafia 2 Definitive Edition"
+    "raw": "Mafia 2 Definitive Edition",
+    "subtitleTitle": "Mafia II Definitive Edition"
   },
   {
     "title": "Mafia 3 Definitive Edition",
     "source_title": "Mafia 3 Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3283,
-    "raw": "Mafia 3 Definitive Edition"
+    "raw": "Mafia 3 Definitive Edition",
+    "subtitleTitle": "Mafia III Definitive Edition"
   },
   {
     "title": "Mafia Definitive Edition",
     "source_title": "Mafia Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3284,
-    "raw": "Mafia Definitive Edition"
+    "raw": "Mafia Definitive Edition",
+    "subtitleTitle": "Mafia I Definitive Edition"
   },
   {
     "title": "Mages and Treasures",
@@ -30144,19 +30209,21 @@
     "title": "Marvels Spider Man",
     "source_title": "Marvels Spider Man",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3348,
-    "raw": "Marvels Spider Man"
+    "raw": "Marvels Spider Man",
+    "subtitleTitle": "Marvel's Spiderman"
   },
   {
     "title": "Marvels Spider Man Miles Morales",
     "source_title": "Marvels Spider Man Miles Morales",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3349,
-    "raw": "Marvels Spider Man Miles Morales"
+    "raw": "Marvels Spider Man Miles Morales",
+    "subtitleTitle": "Marvel's Spider Man Miles Morales"
   },
   {
     "title": "Mary Skelter 2",
@@ -32547,10 +32614,11 @@
     "title": "Mortal Kombat 11 Ultimate",
     "source_title": "Mortal Kombat 11 Ultimate",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3615,
-    "raw": "Mortal Kombat 11 Ultimate"
+    "raw": "Mortal Kombat 11 Ultimate",
+    "subtitleTitle": "Mortal Kombat 11 Ultimate Editon"
   },
   {
     "title": "Mortal Kombat 2",
@@ -32808,19 +32876,21 @@
     "title": "MotoGP 24",
     "source_title": "MotoGP 24",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3644,
-    "raw": "MotoGP 24"
+    "raw": "MotoGP 24",
+    "subtitleTitle": "MOTOGP24"
   },
   {
     "title": "MotoGP 25",
     "source_title": "MotoGP 25",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3645,
-    "raw": "MotoGP 25"
+    "raw": "MotoGP 25",
+    "subtitleTitle": "MOTOGP25"
   },
   {
     "title": "Motor Strike Immortal Legends",
@@ -33717,10 +33787,11 @@
     "title": "Naruto x Boruto Ultimate Ninja Storm Connections Ultimate Edition",
     "source_title": "Naruto x Boruto Ultimate Ninja Storm Connections Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3745,
-    "raw": "Naruto x Boruto Ultimate Ninja Storm Connections Ultimate Edition"
+    "raw": "Naruto x Boruto Ultimate Ninja Storm Connections Ultimate Edition",
+    "subtitleTitle": "Naruto X Boruto Ultimate Ninja Storm Connection"
   },
   {
     "title": "NASCAR 21 Ignition",
@@ -34977,10 +35048,11 @@
     "title": "NieR Automata Game of The YoRHa Edition",
     "source_title": "NieR Automata Game of The YoRHa Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3885,
-    "raw": "NieR Automata Game of The YoRHa Edition"
+    "raw": "NieR Automata Game of The YoRHa Edition",
+    "subtitleTitle": "NieR Automata Game of The YoRHa Edition"
   },
   {
     "title": "Nier Replicant ver.1.22474487139..",
@@ -35688,28 +35760,31 @@
     "title": "Octopath Traveler",
     "source_title": "Octopath Traveler",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3964,
-    "raw": "Octopath Traveler"
+    "raw": "Octopath Traveler",
+    "subtitleTitle": "Octopath Traveler"
   },
   {
     "title": "Octopath Traveler 0",
     "source_title": "Octopath Traveler 0",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3965,
-    "raw": "Octopath Traveler 0"
+    "raw": "Octopath Traveler 0",
+    "subtitleTitle": "Octopath Traveler 0"
   },
   {
     "title": "Octopath Traveler 2",
     "source_title": "Octopath Traveler 2",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 3966,
-    "raw": "Octopath Traveler 2"
+    "raw": "Octopath Traveler 2",
+    "subtitleTitle": "Octopath Traveler II"
   },
   {
     "title": "Odallus The Dark Call",
@@ -36039,10 +36114,11 @@
     "title": "One Piece Odyssey",
     "source_title": "One Piece Odyssey",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4003,
-    "raw": "One Piece Odyssey"
+    "raw": "One Piece Odyssey",
+    "subtitleTitle": "ONE PIECE ODYSSEY"
   },
   {
     "title": "One Piece Pirate Warriors 3",
@@ -36156,10 +36232,11 @@
     "title": "Onimusha 2 Samurais Destiny",
     "source_title": "Onimusha 2 Samurais Destiny",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4016,
-    "raw": "Onimusha 2 Samurais Destiny"
+    "raw": "Onimusha 2 Samurais Destiny",
+    "subtitleTitle": "Onimusha 2 Samurai Destiny"
   },
   {
     "title": "Onimusha 3 Demon Siege",
@@ -36201,10 +36278,11 @@
     "title": "Onimusha Warlords",
     "source_title": "Onimusha Warlords",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4021,
-    "raw": "Onimusha Warlords"
+    "raw": "Onimusha Warlords",
+    "subtitleTitle": "Onimusha Warlords"
   },
   {
     "title": "Onimusha Warlords (2001)",
@@ -36624,10 +36702,11 @@
     "title": "P.T. (Silent Hills)",
     "source_title": "P.T. (Silent Hills)",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4068,
-    "raw": "P.T. (Silent Hills)"
+    "raw": "P.T. (Silent Hills)",
+    "subtitleTitle": "P.T. (Silent Hills)"
   },
   {
     "title": "Pac Man 256",
@@ -37263,19 +37342,21 @@
     "title": "Persona 3 Portable",
     "source_title": "Persona 3 Portable",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4139,
-    "raw": "Persona 3 Portable"
+    "raw": "Persona 3 Portable",
+    "subtitleTitle": "Persona 3 Portable"
   },
   {
     "title": "Persona 3 Reload Digital Premium Edition",
     "source_title": "Persona 3 Reload Digital Premium Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4140,
-    "raw": "Persona 3 Reload Digital Premium Edition"
+    "raw": "Persona 3 Reload Digital Premium Edition",
+    "subtitleTitle": "Persona 3 Reload Digital Premium Edition"
   },
   {
     "title": "Persona 4 Arena Ultimax",
@@ -37335,10 +37416,11 @@
     "title": "Persona 5 Royal",
     "source_title": "Persona 5 Royal",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4147,
-    "raw": "Persona 5 Royal"
+    "raw": "Persona 5 Royal",
+    "subtitleTitle": "Persona 5 Royal"
   },
   {
     "title": "Persona 5 Scramble The Phantom Strikers",
@@ -40152,10 +40234,11 @@
     "title": "Red Dead Redemption 2",
     "source_title": "Red Dead Redemption 2",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4460,
-    "raw": "Red Dead Redemption 2"
+    "raw": "Red Dead Redemption 2",
+    "subtitleTitle": "Red Dead Redemption 2"
   },
   {
     "title": "Red Dead Revolver",
@@ -40494,37 +40577,41 @@
     "title": "Resident Evil 4 Remake Gold Edition",
     "source_title": "Resident Evil 4 Remake Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4498,
-    "raw": "Resident Evil 4 Remake Gold Edition"
+    "raw": "Resident Evil 4 Remake Gold Edition",
+    "subtitleTitle": "Resident Evil 4 Remake"
   },
   {
     "title": "Resident Evil 5",
     "source_title": "Resident Evil 5",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4499,
-    "raw": "Resident Evil 5"
+    "raw": "Resident Evil 5",
+    "subtitleTitle": "Resident Evil 5"
   },
   {
     "title": "Resident Evil 6",
     "source_title": "Resident Evil 6",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4500,
-    "raw": "Resident Evil 6"
+    "raw": "Resident Evil 6",
+    "subtitleTitle": "Resident Evil 6"
   },
   {
     "title": "Resident Evil 7 Biohazard Gold Edition",
     "source_title": "Resident Evil 7 Biohazard Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4501,
-    "raw": "Resident Evil 7 Biohazard Gold Edition"
+    "raw": "Resident Evil 7 Biohazard Gold Edition",
+    "subtitleTitle": "Resident Evil 7 Biohazard"
   },
   {
     "title": "Resident Evil 7 Teaser Beginning Hour",
@@ -40629,10 +40716,11 @@
     "title": "Resident Evil Village Gold Edition",
     "source_title": "Resident Evil Village Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4513,
-    "raw": "Resident Evil Village Gold Edition"
+    "raw": "Resident Evil Village Gold Edition",
+    "subtitleTitle": "Resident Evil 8 Village"
   },
   {
     "title": "Resistance Retribution",
@@ -41070,7 +41158,7 @@
     "title": "Rise of The Tomb Raider 20 Year Celebration",
     "source_title": "Rise of The Tomb Raider 20 Year Celebration",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4562,
     "raw": "Rise of The Tomb Raider 20 Year Celebration",
@@ -41431,10 +41519,11 @@
     "title": "Rock Band 4",
     "source_title": "Rock Band 4",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4602,
-    "raw": "Rock Band 4"
+    "raw": "Rock Band 4",
+    "subtitleTitle": "Rock Band 4 Lagu Indonesia"
   },
   {
     "title": "Rock Boshers DX Directors Cut",
@@ -43132,10 +43221,11 @@
     "title": "Sekiro Shadows Die Twice",
     "source_title": "Sekiro Shadows Die Twice",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4791,
-    "raw": "Sekiro Shadows Die Twice"
+    "raw": "Sekiro Shadows Die Twice",
+    "subtitleTitle": "Sekiro Shadows Die Twice G.O.T.Y"
   },
   {
     "title": "Sen no Hatou Arazome no Hime",
@@ -43168,10 +43258,11 @@
     "title": "Sengoku Basara 4 Sumeragi",
     "source_title": "Sengoku Basara 4 Sumeragi",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4795,
-    "raw": "Sengoku Basara 4 Sumeragi"
+    "raw": "Sengoku Basara 4 Sumeragi",
+    "subtitleTitle": "Sengoku Basara 4 Sumeragi"
   },
   {
     "title": "Sengoku Basara Sanada Yukimura Den",
@@ -44248,10 +44339,11 @@
     "title": "SIFU",
     "source_title": "SIFU",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4915,
-    "raw": "SIFU"
+    "raw": "SIFU",
+    "subtitleTitle": "SIFU"
   },
   {
     "title": "Sigi A Fart For Melusina",
@@ -44842,10 +44934,11 @@
     "title": "Sleeping Dogs Definitive Edition",
     "source_title": "Sleeping Dogs Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 4981,
-    "raw": "Sleeping Dogs Definitive Edition"
+    "raw": "Sleeping Dogs Definitive Edition",
+    "subtitleTitle": "Sleeping Dogs Definitive Edition"
   },
   {
     "title": "Slender The Arrival",
@@ -46273,10 +46366,11 @@
     "title": "Spongebob Squarepants Battle for Bikini Bottom Rehydrated",
     "source_title": "Spongebob Squarepants Battle for Bikini Bottom Rehydrated",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5140,
-    "raw": "Spongebob Squarepants Battle for Bikini Bottom Rehydrated"
+    "raw": "Spongebob Squarepants Battle for Bikini Bottom Rehydrated",
+    "subtitleTitle": "SpongeBob SquarePants Battle For Bikini Bottom Rehydrated"
   },
   {
     "title": "SpongeBob SquarePants SuperSponge",
@@ -46291,10 +46385,11 @@
     "title": "SpongeBob SquarePants The Cosmic Shake",
     "source_title": "SpongeBob SquarePants The Cosmic Shake",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5142,
-    "raw": "SpongeBob SquarePants The Cosmic Shake"
+    "raw": "SpongeBob SquarePants The Cosmic Shake",
+    "subtitleTitle": "SpongeBob SquarePants The Cosmic Shake"
   },
   {
     "title": "SpongeBob SquarePants The Patrick Star Game",
@@ -46876,10 +46971,11 @@
     "title": "Star Wars Jedi Fallen Order Deluxe Edition",
     "source_title": "Star Wars Jedi Fallen Order Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5207,
-    "raw": "Star Wars Jedi Fallen Order Deluxe Edition"
+    "raw": "Star Wars Jedi Fallen Order Deluxe Edition",
+    "subtitleTitle": "Star Wars Jedi Fallen Order Deluxe Edition"
   },
   {
     "title": "Star Wars Jedi Knight 2 Jedi Outcast",
@@ -46912,10 +47008,11 @@
     "title": "Star Wars Jedi Survivor",
     "source_title": "Star Wars Jedi Survivor",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5211,
-    "raw": "Star Wars Jedi Survivor"
+    "raw": "Star Wars Jedi Survivor",
+    "subtitleTitle": "Star Wars Jedi Survivor"
   },
   {
     "title": "Star Wars Lethal Alliance",
@@ -47344,10 +47441,11 @@
     "title": "Story of Seasons Friends of Mineral Town",
     "source_title": "Story of Seasons Friends of Mineral Town",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5259,
-    "raw": "Story of Seasons Friends of Mineral Town"
+    "raw": "Story of Seasons Friends of Mineral Town",
+    "subtitleTitle": "Story of Seasons Friends of Mineral Town"
   },
   {
     "title": "Story of Seasons Pioneers of Olive Town",
@@ -47425,10 +47523,11 @@
     "title": "Stray",
     "source_title": "Stray",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5268,
-    "raw": "Stray"
+    "raw": "Stray",
+    "subtitleTitle": "STRAY"
   },
   {
     "title": "Stray Souls",
@@ -47947,11 +48046,11 @@
     "title": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
     "source_title": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5326,
     "raw": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
-    "subtitleTitle": "Suikoden I II HD Remaster"
+    "subtitleTitle": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars"
   },
   {
     "title": "Suikoden The Last Hope",
@@ -50432,10 +50531,11 @@
     "title": "The Callisto Protocol",
     "source_title": "The Callisto Protocol",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5602,
-    "raw": "The Callisto Protocol"
+    "raw": "The Callisto Protocol",
+    "subtitleTitle": "The Callisto Protocol"
   },
   {
     "title": "The Castle Game",
@@ -50675,10 +50775,11 @@
     "title": "The Dark Pictures Anthology Man of Medan",
     "source_title": "The Dark Pictures Anthology Man of Medan",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5629,
-    "raw": "The Dark Pictures Anthology Man of Medan"
+    "raw": "The Dark Pictures Anthology Man of Medan",
+    "subtitleTitle": "The Dark Pictures Man of Medan"
   },
   {
     "title": "The Dark Pictures Anthology The Devil in Me",
@@ -50918,10 +51019,11 @@
     "title": "The Evil Within 2",
     "source_title": "The Evil Within 2",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5656,
-    "raw": "The Evil Within 2"
+    "raw": "The Evil Within 2",
+    "subtitleTitle": "The Evil Within 2"
   },
   {
     "title": "The Evil Within Complete Edition",
@@ -51791,19 +51893,21 @@
     "title": "The Last of Us Part 2",
     "source_title": "The Last of Us Part 2",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5753,
-    "raw": "The Last of Us Part 2"
+    "raw": "The Last of Us Part 2",
+    "subtitleTitle": "The Last of Us Part II"
   },
   {
     "title": "The Last of Us Remastered",
     "source_title": "The Last of Us Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5754,
-    "raw": "The Last of Us Remastered"
+    "raw": "The Last of Us Remastered",
+    "subtitleTitle": "The Last of Us Remastered"
   },
   {
     "title": "The Last Remnant Remastered",
@@ -53393,10 +53497,11 @@
     "title": "The Witcher 3 Wild Hunt Game of The Year Edition",
     "source_title": "The Witcher 3 Wild Hunt Game of The Year Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 5931,
-    "raw": "The Witcher 3 Wild Hunt Game of The Year Edition"
+    "raw": "The Witcher 3 Wild Hunt Game of The Year Edition",
+    "subtitleTitle": "The Witcher 3 Wild Hunt G.O.T.Y"
   },
   {
     "title": "The Witchs House MV",
@@ -54482,10 +54587,11 @@
     "title": "Tom Clancys Ghost Recon Wildlands Ultimate Edition",
     "source_title": "Tom Clancys Ghost Recon Wildlands Ultimate Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6052,
-    "raw": "Tom Clancys Ghost Recon Wildlands Ultimate Edition"
+    "raw": "Tom Clancys Ghost Recon Wildlands Ultimate Edition",
+    "subtitleTitle": "Tom Clancys Ghost Recon Wildlands Ultimate Edition"
   },
   {
     "title": "Tom Clancys Rainbow Six Siege",
@@ -54590,19 +54696,21 @@
     "title": "Tomb Raider Definitive Edition",
     "source_title": "Tomb Raider Definitive Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6064,
-    "raw": "Tomb Raider Definitive Edition"
+    "raw": "Tomb Raider Definitive Edition",
+    "subtitleTitle": "Tomb Raider Definitive Edition"
   },
   {
     "title": "Tomb Raider I-III Remastered",
     "source_title": "Tomb Raider I-III Remastered",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6065,
-    "raw": "Tomb Raider I-III Remastered"
+    "raw": "Tomb Raider I-III Remastered",
+    "subtitleTitle": "Tomb Raider I II III Remastered Starring Lara Croft"
   },
   {
     "title": "Tomb Raider IV-VI Remastered",
@@ -56363,10 +56471,11 @@
     "title": "Ultra Age",
     "source_title": "Ultra Age",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6261,
-    "raw": "Ultra Age"
+    "raw": "Ultra Age",
+    "subtitleTitle": "Ultra Age"
   },
   {
     "title": "Ultra Street Fighter 4",
@@ -56552,10 +56661,11 @@
     "title": "Uncharted 4 A Thiefs End",
     "source_title": "Uncharted 4 A Thiefs End",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6282,
-    "raw": "Uncharted 4 A Thiefs End"
+    "raw": "Uncharted 4 A Thiefs End",
+    "subtitleTitle": "Uncharted 4 A Thiefs End"
   },
   {
     "title": "Uncharted Drakes Fortune Remastered",
@@ -56570,19 +56680,21 @@
     "title": "Uncharted The Lost Legacy",
     "source_title": "Uncharted The Lost Legacy",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6284,
-    "raw": "Uncharted The Lost Legacy"
+    "raw": "Uncharted The Lost Legacy",
+    "subtitleTitle": "Uncharted Lost Legacy"
   },
   {
     "title": "Uncharted The Nathan Drake Collection",
     "source_title": "Uncharted The Nathan Drake Collection",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6285,
-    "raw": "Uncharted The Nathan Drake Collection"
+    "raw": "Uncharted The Nathan Drake Collection",
+    "subtitleTitle": "Uncharted The Nathan Drake Collection"
   },
   {
     "title": "UNCTRL",
@@ -56903,10 +57015,11 @@
     "title": "Upin and Ipin Universe",
     "source_title": "Upin and Ipin Universe",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6321,
-    "raw": "Upin and Ipin Universe"
+    "raw": "Upin and Ipin Universe",
+    "subtitleTitle": "UPIN IPIN UNIVERSE"
   },
   {
     "title": "Urban Chaos Riot Response",
@@ -57641,10 +57754,11 @@
     "title": "Visage",
     "source_title": "Visage",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6403,
-    "raw": "Visage"
+    "raw": "Visage",
+    "subtitleTitle": "Visage"
   },
   {
     "title": "Visco Collection",
@@ -58163,19 +58277,21 @@
     "title": "Watch Dogs 2 Gold Edition",
     "source_title": "Watch Dogs 2 Gold Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6461,
-    "raw": "Watch Dogs 2 Gold Edition"
+    "raw": "Watch Dogs 2 Gold Edition",
+    "subtitleTitle": "Watch Dogs 2 Gold Edition"
   },
   {
     "title": "Watch Dogs Complete Edition",
     "source_title": "Watch Dogs Complete Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6462,
-    "raw": "Watch Dogs Complete Edition"
+    "raw": "Watch Dogs Complete Edition",
+    "subtitleTitle": "Watch Dogs Complete Edition"
   },
   {
     "title": "Watch Dogs Legion",
@@ -59000,10 +59116,11 @@
     "title": "Wo Long Fallen Dynasty",
     "source_title": "Wo Long Fallen Dynasty",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6554,
-    "raw": "Wo Long Fallen Dynasty"
+    "raw": "Wo Long Fallen Dynasty",
+    "subtitleTitle": "Wo Long Fallen Dynasty"
   },
   {
     "title": "Woah Dave",
@@ -59027,10 +59144,11 @@
     "title": "Wobbly Life",
     "source_title": "Wobbly Life",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6557,
-    "raw": "Wobbly Life"
+    "raw": "Wobbly Life",
+    "subtitleTitle": "Wobbly Life"
   },
   {
     "title": "Wolcen Lords of Mayhem",
@@ -60026,19 +60144,21 @@
     "title": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition",
     "source_title": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6668,
-    "raw": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition"
+    "raw": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition",
+    "subtitleTitle": "Yakuza Kiwami 3 and Dark Ties Deluxe Edition"
   },
   {
     "title": "Yakuza Like A Dragon",
     "source_title": "Yakuza Like A Dragon",
     "size": "",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": false,
     "source_line": 6669,
-    "raw": "Yakuza Like A Dragon"
+    "raw": "Yakuza Like A Dragon",
+    "subtitleTitle": "Yakuza Like A Dragon"
   },
   {
     "title": "Yasai Ninja",
@@ -60737,9 +60857,55 @@
     "title": "The Legend of Zelda Breath of the Wild",
     "source_title": "The Legend of Zelda Breath of the Wild",
     "size": "Ukuran emulator belum dicantumkan",
-    "subtitle": false,
+    "subtitle": true,
     "isNew": true,
     "source_line": 0,
-    "raw": "The Legend of Zelda Breath of the Wild"
+    "raw": "The Legend of Zelda Breath of the Wild",
+    "subtitleTitle": "The Legend of Zelda Breath of the Wild"
+  },
+  {
+    "title": "Grand Theft Auto III The Definitive Edition",
+    "source_title": "Grand Theft Auto III The Definitive Edition",
+    "size": "",
+    "subtitle": true,
+    "subtitleTitle": "Grand Theft Auto III The Definitive Edition",
+    "isNew": false,
+    "raw": "Grand Theft Auto III The Definitive Edition"
+  },
+  {
+    "title": "Grand Theft Auto San Andreas The Definitive Edition",
+    "source_title": "Grand Theft Auto San Andreas The Definitive Edition",
+    "size": "",
+    "subtitle": true,
+    "subtitleTitle": "Grand Theft Auto San Andreas The Definitive Edition",
+    "isNew": false,
+    "raw": "Grand Theft Auto San Andreas The Definitive Edition"
+  },
+  {
+    "title": "Grand Theft Auto Vice City The Definitive Edition",
+    "source_title": "Grand Theft Auto Vice City The Definitive Edition",
+    "size": "",
+    "subtitle": true,
+    "subtitleTitle": "Grand Theft Auto Vice City The Definitive Edition",
+    "isNew": false,
+    "raw": "Grand Theft Auto Vice City The Definitive Edition"
+  },
+  {
+    "title": "Resident Evil 2 Remake",
+    "source_title": "Resident Evil 2 Remake",
+    "size": "",
+    "subtitle": true,
+    "subtitleTitle": "Resident Evil 2 Remake",
+    "isNew": false,
+    "raw": "Resident Evil 2 Remake"
+  },
+  {
+    "title": "Resident Evil 3 Remake",
+    "source_title": "Resident Evil 3 Remake",
+    "size": "",
+    "subtitle": true,
+    "subtitleTitle": "Resident Evil 3 Remake",
+    "isNew": false,
+    "raw": "Resident Evil 3 Remake"
   }
 ]
