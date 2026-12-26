@@ -1003,7 +1003,7 @@ Petunjuk: Cocokkan judul game dengan nama file gambar cover berformat JPG. Jika 
      Cover: [BELUM ADA COVER / ISI NAMA FILE]
 
 0334. Braid PSN
-     Cover: covers/braid-anniversary-edition.jpg
+     Cover: [BELUM ADA COVER / ISI NAMA FILE]
 
 0335. Brain Challenge
      Cover: [BELUM ADA COVER / ISI NAMA FILE]
